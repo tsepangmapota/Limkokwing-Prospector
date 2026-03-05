@@ -1,0 +1,25 @@
+﻿# Dependencies
+node_modules/
+
+# Expo and build files
+.expo/
+android/
+ios/
+
+# Git files
+.git/
+.gitignore
+
+# Logs and temporary files
+*.log
+*.md
+.DS_Store
+
+# Your videos (THIS IS KEY - exclude them from build)
+assets/videos/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# These are now handled by YouTube URLs
