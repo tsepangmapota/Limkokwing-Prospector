@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "LimkokwingApp_20260221_1619",
-    "slug": "LimkokwingApp_20260221_1619",
+  "name": "Limkokwing-Prospectus-2026",
+    "slug": "Limkokwing-Prospectus-2026",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/icon.png  ",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
@@ -28,8 +28,9 @@
     },
     "extra": {
       "eas": {
-        "projectId": "93ee61cc-f349-4258-83da-6bc8aa5ac005"
+        "projectId": "c61754c7-8f10-4e65-9c01-f2c0249ddcf7"
       }
-    }
+    },
+    "owner": "tsepang"
   }
 }
